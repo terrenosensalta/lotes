@@ -50,7 +50,7 @@ aparece cuando Ale escribe `pendientes`.
 
 ### Lo que hace Ale (Meta pide los datos del titular)
 1. Elegir el número del bot. Tiene que ser un número que **no** esté abierto en la app
-   de WhatsApp (o borrarlo de la app). Puede ser +54 9 387 569-9340 si está libre.
+   de WhatsApp (o borrarlo de la app). Ale pidió NO usar +54 9 387 569-9340.
 2. En developers.facebook.com: crear una app tipo "Empresa", agregar el caso de uso
    WhatsApp y vincularla al portfolio "terrenosensalta.ar".
 3. En WhatsApp → Configuración de la API: agregar el número, verificarlo por SMS y
